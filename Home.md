@@ -1,1 +1,1 @@
-Welcome to the Charish.github.io- wiki!
+Welcome to the Charish.github.io wiki!
